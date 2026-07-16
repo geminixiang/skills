@@ -1,12 +1,16 @@
 {
   "name": "@geminixiang/pi-cicd-status",
-  "version": "0.0.1",
-  "description": "Pi coding agent skill for checking CI/CD status from GitHub check runs, workflow runs, branches, PRs, commits, and releases",
+  "version": "0.0.2",
+  "description": "Focused Pi coding agent skills for CI/CD, GCP IAM auditing, Jina web research, and reflection",
   "repository": {
     "type": "git",
-    "url": "https://github.com/geminixiang/skills.git"
+    "url": "git+https://github.com/geminixiang/skills.git"
   },
   "readme": "README.md",
+  "files": [
+    "README.md",
+    "skills"
+  ],
   "type": "module",
   "keywords": [
     "pi-package",
@@ -14,7 +18,11 @@
     "ci",
     "cd",
     "github-actions",
-    "cicd"
+    "cicd",
+    "jina-ai",
+    "web-search",
+    "web-reader",
+    "gcp-iam"
   ],
   "pi": {
     "skills": [
