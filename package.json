@@ -1,7 +1,7 @@
 {
   "name": "@geminixiang/pi-cicd-status",
   "version": "0.0.2",
-  "description": "Focused Pi coding agent skills for CI/CD, GCP IAM auditing, Jina web research, and reflection",
+  "description": "Focused Pi coding agent skills for CI/CD, GCP resource requests, IAM auditing, web research, and reflection",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/geminixiang/skills.git"
@@ -22,7 +22,9 @@
     "jina-ai",
     "web-search",
     "web-reader",
-    "gcp-iam"
+    "gcp-iam",
+    "gcp-terraform",
+    "infrastructure-request"
   ],
   "pi": {
     "skills": [

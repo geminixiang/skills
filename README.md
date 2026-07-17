@@ -12,5 +12,6 @@ pi install npm:@geminixiang/pi-cicd-status
 - **gcp-iam-principal-audit** — audit effective GCP IAM access and impersonation.
 - **jina** — read web pages/documents, search, and run multi-source research through Jina AI.
 - **reflection** — review failures and turn them into tested process improvements.
+- **request-gcp-resource** — create application-style Terraform PRs for GCP resource and access requests.
 
 The package name is retained for backward compatibility; installation exposes every skill above.
